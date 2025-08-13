@@ -1,0 +1,29 @@
+img {
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+}
+body {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    height: auto;          
+    text-align: center;
+    background-color: gray;
+}
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+#id1 {
+    color: blue;
+}
+.hi {
+    font-family: 'Arial', sans-serif;
+}
+
+
+
+
